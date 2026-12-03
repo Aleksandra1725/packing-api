@@ -14,7 +14,6 @@
 Python 3.13, FastAPI, Uvicorn, SQLite.
 Данные сохраняются в базе SQLite.
 
-
 ## Документация
 
 https://aleksandra1725.github.io/packing-api/
