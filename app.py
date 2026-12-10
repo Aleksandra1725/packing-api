@@ -80,6 +80,7 @@ def create_app(database_path=None):
         CORSMiddleware,
         allow_origins=["*"],
         allow_credentials=False,
+        allow_private_network=True,
         allow_methods=["GET", "POST", "PATCH", "DELETE"],
         allow_headers=["Content-Type"],
     )
